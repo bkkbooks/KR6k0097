@@ -1,0 +1,165 @@
+canonical_identifier: bkk:krp/KR6k0097/v1
+canonical_location: https://kanripo.org/bkk/KR6k0097/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 梵網經合註
+  identifiers:
+    alt_id:
+    - X38n0694
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X38/X38n0694.xml
+    old_id: X38n0694
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0097_000.yaml, hash: 'sha256:fb950cc69c9bc1a025f0a171646997da1c3333a69246e61c60fefdcadb1f2137'}
+  - {seq: 1, filename: KR6k0097_001.yaml, hash: 'sha256:f590050f9bea31911f70b763d428d9d225f006cf13bbc44c366ee26708b495a5'}
+  - {seq: 2, filename: KR6k0097_002.yaml, hash: 'sha256:6ed6c2a6b34e97f01da2fa5adc42bf627261a9c1042e53739d3c998be9b5af10'}
+  - {seq: 3, filename: KR6k0097_003.yaml, hash: 'sha256:8176a7463922bddfc61db1ddd378992b3891aa6fc7531c44cd863af4cd6a59ce'}
+  - {seq: 4, filename: KR6k0097_004.yaml, hash: 'sha256:177a69e91c3752ffad60d200d77923183796f503e832ec05a3da2dd533ccca5e'}
+  - {seq: 5, filename: KR6k0097_005.yaml, hash: 'sha256:4f0d4b222b12be203b8564f0dacdf64ffe355b8f57c5eb1e126ef5e5fb34befd'}
+  - {seq: 6, filename: KR6k0097_006.yaml, hash: 'sha256:542a2a8f96554a91682307f891fb50262b85e7eab694986c440a18a55da10faf'}
+  - {seq: 7, filename: KR6k0097_007.yaml, hash: 'sha256:64325adca5f5537a529377e08c852d4acdc60ed92ae854b56f8ac806ab1e9e24'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0097_000.markers.yaml, hash: 'sha256:24e152e9bd94feca7a5bf5df923f32748c2dc58d2f2f89f536103c46b8d9ad4d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0097_001.markers.yaml, hash: 'sha256:a18f6f1cf5c3949914c35f6dec46898c96ae51b7f2544f8140b9d0c19e65082d'}
+  - {seq: 2, role: markers, filename: assets/KR6k0097_002.markers.yaml, hash: 'sha256:cf2cc9788eb078d21a141e9fc85ebcf8675758a098f96bf0dc2e3dd79561a70d'}
+  - {seq: 3, role: markers, filename: assets/KR6k0097_003.markers.yaml, hash: 'sha256:60656b0c11eed50957df6fb3f8c37fb0f6879c4ee386d248b04519ac32ee0745'}
+  - {seq: 4, role: markers, filename: assets/KR6k0097_004.markers.yaml, hash: 'sha256:1fb64d5e9b79e722dafbc58df63d0f6f1dfa3240ffa13a67ef7863e2eefc17d8'}
+  - {seq: 5, role: markers, filename: assets/KR6k0097_005.markers.yaml, hash: 'sha256:a05d10200a2c809df578eb322274ceef12eb2b0f9007fb63b9753d84ded40632'}
+  - {seq: 6, role: markers, filename: assets/KR6k0097_006.markers.yaml, hash: 'sha256:f758d9ccce68268fd1cc9f1725d70b76e3c2ff2eb4c3a7d75f5c8e6d714c6b12'}
+  - {seq: 7, role: markers, filename: assets/KR6k0097_007.markers.yaml, hash: 'sha256:53546cc40120a024e3514f7e326b4b75ba9f7f864ed8f07838f8eb0250ca3ec3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6k0097_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 694-A 梵網合註綠起
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0097_X_000-mulu-2
+    span:
+    - front
+    - 726
+    - 726
+  label: 凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6k0097_X_000-mulu-3
+    span:
+    - front
+    - 1275
+    - 1275
+  label: 佛說梵網經菩薩心地品合註
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0097_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 13392
+  label: 佛說梵網經菩薩心地品合註卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0097_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 16520
+  label: 佛說梵網經菩薩心地品合註卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6k0097_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 13857
+  label: 佛說梵網經菩薩心地品合註卷第三下卷初
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6k0097_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 12731
+  label: 佛說梵網經菩薩心地品合註卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6k0097_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 10807
+  label: 佛說梵網經菩薩心地品合註卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6k0097_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 13096
+  label: 佛說梵網經菩薩心地品合註卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0097_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 13117
+  label: 佛說梵網經菩薩心地品合註卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0097_X_007-mulu-1
+    span:
+    - body
+    - 12485
+    - 12485
+  label: No. 694-B 合註䟦語
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6k0097_X_007-mulu-2
+    span:
+    - body
+    - 12661
+    - 12661
+  label: No. 694-C 䟦
+  type: mulu
+  level: 1
+hash: sha256:9860c1c466a61b3c6d9a26c8a876c866d747d169f1f8d018c84552009849b3a8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
